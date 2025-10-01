@@ -26,6 +26,8 @@ public class CellPhoneApplication {
         System.out.println("Who is the owner of the phone? ");
         phone1.setOwner(scanner.nextLine());
 
+        //phone2
+
         CellPhone phone2 = new CellPhone();
 
         System.out.println("What is the serial number (000000 - 9999999)? ");

@@ -70,7 +70,7 @@ public class CellPhone {
     }
 
     public void dial(CellPhone phone){
-        System.out.println("\n" + owner + "'s phone is calling " + phone.phoneNumber);
+        System.out.println("\n" + owner + "'s phone is calling " + phone.getPhoneNumber());
     }
 
 }
